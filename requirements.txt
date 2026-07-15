@@ -1,0 +1,11 @@
+# These 5 packages are the only ones needed for this EOT track.
+# scikit-learn is pinned deliberately: model.pkl was trained/pickled with
+# 1.8.0, and unpickling with a newer sklearn (e.g. 1.9.x) can fail with
+# "ModuleNotFoundError: No module named '_loss'" due to internal module
+# reorganization between versions. Install this exact version first if
+# you hit that error.
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+pandas==3.0.2
+soundfile==0.14.0
